@@ -11,7 +11,7 @@
 * [Role & Responsibilities]
 * [Essential Skills]
 * [Tools and Technologies]
-* [Green software motivation]
+* [Green software motivation & needs]
 
 ## Software Engineer
 
