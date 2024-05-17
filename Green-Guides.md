@@ -7,7 +7,11 @@
 
 ## DevOps Engineer
 
-[Definition of the persona]
+* [Job Description]
+* [Role & Responsibilities]
+* [Essential Skills]
+* [Tools and Technologies]
+* [Green software motivation]
 
 ## Software Engineer
 
