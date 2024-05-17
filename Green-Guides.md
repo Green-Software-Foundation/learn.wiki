@@ -7,6 +7,7 @@
 
 ## DevOps Engineer
 
+* [Experience and Seniority - Assuming mid-level]
 * [Job Description]
 * [Role & Responsibilities]
 * [Essential Skills]
