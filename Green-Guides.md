@@ -13,6 +13,8 @@
 * [Tools and Technologies]
 * [Green software motivation & needs]
 
+([reference](https://www.simplilearn.com/devops-engineer-job-description-article#:~:text=A%20DevOps%20Engineer%20should%20be,configuration%20management%2C%20and%20many%20others.))
+
 ## Software Engineer
 
 [Definition of the persona]
